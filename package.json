@@ -1,0 +1,19 @@
+{
+  "name": "file-server",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "test": "nyc mocha",
+    "coverage": "nyc report --reporter=text-lcov | coveralls"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "nyc": "^17.1.0",
+    "sinon": "^15.2.0"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "uuid": "^9.0.0"
+  }
+}

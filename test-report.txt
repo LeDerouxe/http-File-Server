@@ -1,0 +1,27 @@
+
+> file-server@1.0.0 test
+> nyc mocha --reporter spec
+
+
+
+  API tests (simple)
+    √ uploadImage -> returns ok and filename
+    √ uploadImage -> busboy error => 500
+    √ uploadImage -> no extension in original name -> .png default
+    √ downloadImage -> 200 sets Content-Type and pipes stream
+    √ downloadImage -> 404 when missing
+
+  Unit tests (simple)
+    √ downloadImage -> 404 when fs.stat errors
+    √ downloadImage -> 404 when not a file (stats.isFile false)
+    √ downloadImage -> createReadStream and pipe when file exists
+
+
+  8 passing (15ms)
+
+-------------|---------|----------|---------|---------|-------------------
+File         | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------|---------|----------|---------|---------|-------------------
+All files    |   96.66 |     87.5 |     100 |   96.66 |                   
+ handlers.js |   96.66 |     87.5 |     100 |   96.66 | 9                 
+-------------|---------|----------|---------|---------|-------------------
